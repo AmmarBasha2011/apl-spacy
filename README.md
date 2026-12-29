@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة spacy للغة APL
 
 كلمات عربية للغة APL تلف spacy.
